@@ -6,14 +6,89 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1068752B2EE9AC7300276490 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1068752A2EE9AC7300276490 /* WidgetKit.framework */; };
+		1068752D2EE9AC7400276490 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1068752C2EE9AC7300276490 /* SwiftUI.framework */; };
+		106875382EE9AC7500276490 /* HotDogTrackerWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 106875282EE9AC7300276490 /* HotDogTrackerWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		106875362EE9AC7500276490 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1068750E2EE9AC6400276490 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 106875272EE9AC7300276490;
+			remoteInfo = HotDogTrackerWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		1068753D2EE9AC7500276490 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				106875382EE9AC7500276490 /* HotDogTrackerWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		106875162EE9AC6500276490 /* HotDogTrackerApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HotDogTrackerApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		106875282EE9AC7300276490 /* HotDogTrackerWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = HotDogTrackerWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		1068752A2EE9AC7300276490 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		1068752C2EE9AC7300276490 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		106875502EEA2F6700276490 /* HotDogTrackerWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = HotDogTrackerWidgetExtension.entitlements; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		106875392EE9AC7500276490 /* Exceptions for "HotDogTrackerWidget" folder in "HotDogTrackerWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 106875272EE9AC7300276490 /* HotDogTrackerWidgetExtension */;
+		};
+		106875492EEA05AC00276490 /* Exceptions for "Fonts" folder in "HotDogTrackerApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"InterTight-Medium.ttf",
+			);
+			target = 106875152EE9AC6500276490 /* HotDogTrackerApp */;
+		};
+		1068754A2EEA05AC00276490 /* Exceptions for "Fonts" folder in "HotDogTrackerWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"InterTight-Medium.ttf",
+			);
+			target = 106875272EE9AC7300276490 /* HotDogTrackerWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		106875182EE9AC6500276490 /* HotDogTrackerApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = HotDogTrackerApp;
+			sourceTree = "<group>";
+		};
+		1068752E2EE9AC7400276490 /* HotDogTrackerWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				106875392EE9AC7500276490 /* Exceptions for "HotDogTrackerWidget" folder in "HotDogTrackerWidgetExtension" target */,
+			);
+			path = HotDogTrackerWidget;
+			sourceTree = "<group>";
+		};
+		106875422EE9BFA500276490 /* Fonts */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				106875492EEA05AC00276490 /* Exceptions for "Fonts" folder in "HotDogTrackerApp" target */,
+				1068754A2EEA05AC00276490 /* Exceptions for "Fonts" folder in "HotDogTrackerWidgetExtension" target */,
+			);
+			path = Fonts;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -26,14 +101,27 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		106875252EE9AC7300276490 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1068752D2EE9AC7400276490 /* SwiftUI.framework in Frameworks */,
+				1068752B2EE9AC7300276490 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		1068750D2EE9AC6400276490 = {
 			isa = PBXGroup;
 			children = (
+				106875502EEA2F6700276490 /* HotDogTrackerWidgetExtension.entitlements */,
 				106875182EE9AC6500276490 /* HotDogTrackerApp */,
+				1068752E2EE9AC7400276490 /* HotDogTrackerWidget */,
+				106875292EE9AC7300276490 /* Frameworks */,
 				106875172EE9AC6500276490 /* Products */,
+				106875422EE9BFA500276490 /* Fonts */,
 			);
 			sourceTree = "<group>";
 		};
@@ -41,8 +129,18 @@
 			isa = PBXGroup;
 			children = (
 				106875162EE9AC6500276490 /* HotDogTrackerApp.app */,
+				106875282EE9AC7300276490 /* HotDogTrackerWidgetExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		106875292EE9AC7300276490 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1068752A2EE9AC7300276490 /* WidgetKit.framework */,
+				1068752C2EE9AC7300276490 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -55,13 +153,16 @@
 				106875122EE9AC6500276490 /* Sources */,
 				106875132EE9AC6500276490 /* Frameworks */,
 				106875142EE9AC6500276490 /* Resources */,
+				1068753D2EE9AC7500276490 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				106875372EE9AC7500276490 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				106875182EE9AC6500276490 /* HotDogTrackerApp */,
+				106875422EE9BFA500276490 /* Fonts */,
 			);
 			name = HotDogTrackerApp;
 			packageProductDependencies = (
@@ -69,6 +170,28 @@
 			productName = HotDogTrackerApp;
 			productReference = 106875162EE9AC6500276490 /* HotDogTrackerApp.app */;
 			productType = "com.apple.product-type.application";
+		};
+		106875272EE9AC7300276490 /* HotDogTrackerWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1068753A2EE9AC7500276490 /* Build configuration list for PBXNativeTarget "HotDogTrackerWidgetExtension" */;
+			buildPhases = (
+				106875242EE9AC7300276490 /* Sources */,
+				106875252EE9AC7300276490 /* Frameworks */,
+				106875262EE9AC7300276490 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1068752E2EE9AC7400276490 /* HotDogTrackerWidget */,
+			);
+			name = HotDogTrackerWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = HotDogTrackerWidgetExtension;
+			productReference = 106875282EE9AC7300276490 /* HotDogTrackerWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -81,6 +204,9 @@
 				LastUpgradeCheck = 2600;
 				TargetAttributes = {
 					106875152EE9AC6500276490 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					106875272EE9AC7300276490 = {
 						CreatedOnToolsVersion = 26.0.1;
 					};
 				};
@@ -100,12 +226,20 @@
 			projectRoot = "";
 			targets = (
 				106875152EE9AC6500276490 /* HotDogTrackerApp */,
+				106875272EE9AC7300276490 /* HotDogTrackerWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		106875142EE9AC6500276490 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		106875262EE9AC7300276490 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +256,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		106875242EE9AC7300276490 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		106875372EE9AC7500276490 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 106875272EE9AC7300276490 /* HotDogTrackerWidgetExtension */;
+			targetProxy = 106875362EE9AC7500276490 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		1068751F2EE9AC6600276490 /* Debug */ = {
@@ -251,6 +400,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = HotDogTrackerApp/HotDogTrackerApp.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = XFL8CQ52JZ;
@@ -269,12 +419,16 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.needsomevibe.HotDogTrackerApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -283,6 +437,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = HotDogTrackerApp/HotDogTrackerApp.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = XFL8CQ52JZ;
@@ -301,8 +456,74 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.needsomevibe.HotDogTrackerApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		1068753B2EE9AC7500276490 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = HotDogTrackerWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = XFL8CQ52JZ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HotDogTrackerWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "HotDog Tracker";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.needsomevibe.HotDogTrackerApp.HotDogTrackerWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1068753C2EE9AC7500276490 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = HotDogTrackerWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = XFL8CQ52JZ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HotDogTrackerWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "HotDog Tracker";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.needsomevibe.HotDogTrackerApp.HotDogTrackerWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
@@ -327,6 +548,15 @@
 			buildConfigurations = (
 				106875222EE9AC6600276490 /* Debug */,
 				106875232EE9AC6600276490 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1068753A2EE9AC7500276490 /* Build configuration list for PBXNativeTarget "HotDogTrackerWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1068753B2EE9AC7500276490 /* Debug */,
+				1068753C2EE9AC7500276490 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
