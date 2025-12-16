@@ -66,17 +66,38 @@
 			);
 			target = 106875272EE9AC7300276490 /* HotDogTrackerWidgetExtension */;
 		};
+		107FAC8D2EF18905002D3ACB /* Exceptions for "HotDogTrackerWidget" folder in "HotDogTrackerApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				HotDogTrackerWidget.swift,
+				SharedDefaults.swift,
+				SharedViews.swift,
+			);
+			target = 106875152EE9AC6500276490 /* HotDogTrackerApp */;
+		};
+		107FAC942EF189DD002D3ACB /* Exceptions for "HotDogTrackerApp" folder in "HotDogTrackerWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				ContentView.swift,
+				SettingsView.swift,
+			);
+			target = 106875272EE9AC7300276490 /* HotDogTrackerWidgetExtension */;
+		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		106875182EE9AC6500276490 /* HotDogTrackerApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				107FAC942EF189DD002D3ACB /* Exceptions for "HotDogTrackerApp" folder in "HotDogTrackerWidgetExtension" target */,
+			);
 			path = HotDogTrackerApp;
 			sourceTree = "<group>";
 		};
 		1068752E2EE9AC7400276490 /* HotDogTrackerWidget */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
+				107FAC8D2EF18905002D3ACB /* Exceptions for "HotDogTrackerWidget" folder in "HotDogTrackerApp" target */,
 				106875392EE9AC7500276490 /* Exceptions for "HotDogTrackerWidget" folder in "HotDogTrackerWidgetExtension" target */,
 			);
 			path = HotDogTrackerWidget;

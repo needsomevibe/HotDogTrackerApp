@@ -68,7 +68,7 @@ struct HotDogTrackerWidgetEntryView: View {
                     Spacer()
                 }
             }
-            .padding(.bottom, 20.46)
+            .padding(.bottom, 30)
         }
     }
 }
