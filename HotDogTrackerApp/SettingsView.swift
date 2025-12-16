@@ -38,14 +38,6 @@ struct SettingsView: View {
                         Text("\(iconsToFill)/\(totalIcons)")
                             .monospacedDigit()
                     }
-
-                    Button(role: .destructive) {
-                        iconsToFill = 0
-                        SharedDefaults.saveIconsToFill(0)
-                        WidgetCenter.shared.reloadAllTimelines()
-                    } label: {
-                        Text("Restart progress")
-                    }
                 }
             }
             .navigationTitle("Settings")

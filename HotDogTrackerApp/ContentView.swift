@@ -12,6 +12,7 @@ struct ContentView: View {
     @State private var iconsToFill: Int = 0
     @State private var showCompletionAlert: Bool = false
     @State private var showSettings: Bool = false
+    @State private var showRestartConfirm: Bool = false
 
     @State private var totalIcons: Int = SharedDefaults.loadTotalIcons()
     let columns: [GridItem] = Array(repeating: .init(.flexible(), spacing: 10), count: 6)
@@ -29,7 +30,7 @@ struct ContentView: View {
     }
     
     var body: some View {
-        NavigationView {
+        NavigationStack {
             ZStack {
                 VStack(alignment: .center, spacing: 15) {
                     Image("Frame")
@@ -57,10 +58,7 @@ struct ContentView: View {
                         .foregroundColor(.white)
                         .cornerRadius(100)
                         .disabled(isCompleted)
-
-                        // Дополнительная кнопка Restart прямо в UI
                         .padding(.top, 8)
-                        .foregroundColor(.red)
                     }
                 }
                 .padding()
@@ -76,13 +74,22 @@ struct ContentView: View {
                 }
             }
             .toolbar {
-                ToolbarItem(placement: .topBarTrailing) {
+                ToolbarItemGroup(placement: .topBarTrailing) {
+                    Button {
+                        showRestartConfirm = true
+                    } label: {
+                        Image(systemName: "repeat")
+                    }
+                    .accessibilityLabel("Restart progress")
+                    .help("Restart progress")
+
                     Button {
                         showSettings = true
                     } label: {
                         Image(systemName: "gearshape")
                     }
                     .accessibilityLabel("Settings")
+                    .help("Open Settings")
                 }
             }
             .sheet(isPresented: $showSettings, onDismiss: syncFromSharedDefaults) {
@@ -90,9 +97,15 @@ struct ContentView: View {
             }
             .alert("All \(totalIcons) days completed!", isPresented: $showCompletionAlert) {
                 Button("Restart", role: .destructive) { restart() }
-                Button("Cancel", role: .cancel) { }
+                Button("OK", role: .cancel) { }
             } message: {
                 Text("Do you want to restart your progress?")
+            }
+            .alert("Restart progress?", isPresented: $showRestartConfirm) {
+                Button("Restart", role: .destructive) { restart() }
+                Button("Cancel", role: .cancel) { }
+            } message: {
+                Text("This will reset your filled hot dogs to 0.")
             }
         }
     }
